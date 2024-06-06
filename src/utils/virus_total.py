@@ -1,5 +1,5 @@
 import requests
-from config.settings.py import VIRUSTOTAL_API_KEY
+from config.settings import VIRUSTOTAL_API_KEY
 
 def analyze_ip(ip):
     url = f"https://www.virustotal.com/api/v3/ip_addresses/{ip}"
