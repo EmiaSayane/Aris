@@ -1,1 +1,1 @@
-Test1
+Aris es un bot de discord.
