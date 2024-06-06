@@ -1,15 +1,14 @@
 import discord
 from discord.ext import commands
-from src.utils.virus_total import analyze_url
 
 class AnalyzeURL(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
 
-    @commands.command(name="analyze_url")
-    async def analyze_url_command(self, ctx, url: str):
-        result = analyze_url(url)
-        await ctx.send(result)
+    # Aquí puedes definir tus comandos y eventos
+    @commands.command()
+    async def analyze_url(self, ctx, url: str):
+        await ctx.send(f'Analizando URL: {url}')
 
-def setup(bot):
-    bot.add_cog(AnalyzeURL(bot))
+async def setup(bot):
+    await bot.add_cog(AnalyzeURL(bot))
