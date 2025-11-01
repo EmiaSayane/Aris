@@ -24,7 +24,7 @@ class AnalyzeURL(commands.Cog):
                     data = await response.json()
                     analysis_id = data.get('data', {}).get('id')
                     await ctx.send(f'URL enviada para análisis, ID de análisis: {analysis_id}')
-                    
+
                     # Esperar unos segundos para permitir que el análisis se complete
                     import asyncio
                     await asyncio.sleep(5)
@@ -49,7 +49,7 @@ class AnalyzeURL(commands.Cog):
         categories = attributes.get('categories', {})
 
         categories_str = ', '.join(categories.values()) if categories else 'N/A'
-        
+
         embed = discord.Embed(title=f'Análisis de URL: {url}', color=0x8673A1)
         embed.add_field(name='URL', value=url, inline=False)
         embed.add_field(name='Reputación', value=attributes.get('reputation', 'N/A'), inline=False)
