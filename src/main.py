@@ -11,7 +11,8 @@ from config.settings import DISCORD_TOKEN, COMMAND_PREFIX
 initial_extensions = [
     'src.commands.analyze_ip',
     'src.commands.analyze_url',
-    'src.commands.help'
+    'src.commands.help',
+    'src.commands.meme'
 ]
 
 # Definir los intents
