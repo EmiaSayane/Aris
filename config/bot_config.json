@@ -1,0 +1,10 @@
+{
+    "default_settings": {
+        "prefix": "!",
+        "verification_enabled": false,
+        "antispam_enabled": true,
+        "antiraid_enabled": true,
+        "antinuke_enabled": true,
+        "join_log_enabled": true
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "virustotal": "your_virustotal_api_key_here",
+    "ipinfo": "your_ipinfo_token_here",
+    "haveibeenpwned": "your_haveibeenpwned_api_key_here",
+    "google_safe_browsing": "your_google_safe_browsing_key_here",
+    "nvd": "your_nvd_api_key_here"
+}

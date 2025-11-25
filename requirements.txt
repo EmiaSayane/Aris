@@ -1,3 +1,45 @@
-discord.py
-requests
-python-dotenv
+# Discord Bot Requirements
+
+# Discord.py - Framework principal del bot
+discord.py>=2.3.0
+
+# Async HTTP client para APIs
+aiohttp>=3.9.0
+
+# Variables de entorno
+python-dotenv>=1.0.0
+
+# Base de datos
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+
+# HTTP requests (para APIs síncronas)
+requests>=2.31.0
+
+# Procesamiento de imágenes (para captchas)
+Pillow>=10.0.0
+
+# Utilidades de fecha y tiempo
+python-dateutil>=2.8.2
+
+# YAML parsing (opcional para configuraciones)
+pyyaml>=6.0
+
+# Criptografía y seguridad
+cryptography>=41.0.0
+
+# Validación de URLs y datos
+validators>=0.22.0
+
+# Web scraping (para análisis de URLs)
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# DNS queries
+dnspython>=2.4.0
+
+# Geolocalización de IPs (opcional, requiere base de datos)
+# geoip2>=4.7.0
+
+# Utilidades adicionales
+typing-extensions>=4.8.0
